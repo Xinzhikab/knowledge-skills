@@ -4,10 +4,10 @@
 
 | 文件夹 | 内容 | 来源 |
 |---|---|---|
-| `running/` | daniels-running-formula（90 张能力卡） | 《丹尼尔斯经典跑步训练法》 |
-| `nutrition/` | nsca-sport-exercise-nutrition（78 张能力卡） | 《美国国家体能协会运动营养指南》 |
-| `nutrition/` | advanced-sports-nutrition（10 张能力卡） | 《高级运动营养学》（贝纳多特） |
-| `relationships/` | art-of-loving | 《爱的艺术》（弗洛姆） |
+| `book/running/` | daniels-running-formula（90 张能力卡） | 《丹尼尔斯经典跑步训练法》 |
+| `book/nutrition/` | nsca-sport-exercise-nutrition（78 张能力卡） | 《美国国家体能协会运动营养指南》 |
+| `book/nutrition/` | advanced-sports-nutrition（10 张能力卡） | 《高级运动营养学》（贝纳多特） |
+| `book/relationships/` | art-of-loving | 《爱的艺术》（弗洛姆） |
 | `design/` | bilipai-liquid-glass-theme | BiliPai（jay3-yy）液态玻璃主题源码 |
 | `design/` | legado-md3-design | Legado with MD3（HapeLee）设计系统源码 |
 
