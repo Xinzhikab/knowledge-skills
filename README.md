@@ -14,6 +14,7 @@
 | `design/` | orchestella-design | Orchestella Studio（Nyzeep）UI 源码 |
 | `design/` | flclash-liquid-glass | FlClash（chen08209）液态玻璃设计源码 |
 | `design/` | metrolist-design | Metrolist（MetrolistGroup）设计系统源码 |
+| `experience/` | grilling | 拷问式追问工作流（主人自创，仅「启动拷问模式」触发） |
 
 三端同步：GitHub 本仓库 / Google Drive「知识库备份」/ NAS 知识库 `03-Skills/`。习惯先存云盘，再同步另外两端。
 本地安装位置：`~/workspace/custom-skills/`。改动先改本地，再同步回本仓库。
