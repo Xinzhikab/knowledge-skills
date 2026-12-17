@@ -1,6 +1,7 @@
 # knowledge-skills
 
 个人知识库技能备份：把书与优秀开源项目蒸馏成的 AI 技能，按领域用文件夹分类存放。
+入库前先读根目录 [AGENTS.md](AGENTS.md) 规范。
 
 | 文件夹 | 内容 | 来源 |
 |---|---|---|
@@ -10,5 +11,9 @@
 | `book/relationships/` | art-of-loving | 《爱的艺术》（弗洛姆） |
 | `design/` | bilipai-liquid-glass-theme | BiliPai（jay3-yy）液态玻璃主题源码 |
 | `design/` | legado-md3-design | Legado with MD3（HapeLee）设计系统源码 |
+| `design/` | orchestella-design | Orchestella Studio（Nyzeep）UI 源码 |
+| `design/` | flclash-liquid-glass | FlClash（chen08209）液态玻璃设计源码 |
+| `design/` | metrolist-design | Metrolist（MetrolistGroup）设计系统源码 |
 
+三端同步：GitHub 本仓库 / Google Drive「知识库备份」/ NAS 知识库 `03-Skills/`。习惯先存云盘，再同步另外两端。
 本地安装位置：`~/workspace/custom-skills/`。改动先改本地，再同步回本仓库。
