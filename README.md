@@ -15,6 +15,7 @@
 | `design/` | flclash-liquid-glass | FlClash（chen08209）液态玻璃设计源码 |
 | `design/` | metrolist-design | Metrolist（MetrolistGroup）设计系统源码 |
 | `design/` | neo-brutalism-design | 新粗野主义 UI 风格识别（粗黑边框/硬阴影/亮色撞色/直角卡片，公益站常见） |
+| `design/` | apple-design | Apple WWDC 流体界面设计原则（jorinyang/apple-design） |
 | `experience/` | grilling | 拷问式追问工作流（主人自创，仅「启动拷问模式」触发） |
 
 三端同步：GitHub 本仓库 / Google Drive「知识库备份」/ NAS 知识库 `03-Skills/`。习惯先存云盘，再同步另外两端。
