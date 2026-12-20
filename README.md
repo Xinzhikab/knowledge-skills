@@ -19,6 +19,7 @@
 | `design/` | taste-pm | 产品设计品味与设计系统落地 |
 | `design/` | refactoring-ui | Refactoring UI 视觉层级/间距/颜色（wondelai/skills，MIT） |
 | `design/` | norman-everyday-design | 设计心理学（诺曼《日常的设计》提炼） |
+| `design/` | xingchen-ui-delivery | 星辰 UI 开工与交付（组件开发/页面接入/Golden·Widgetbook 验收/返工复盘） |
 | `experience/` | grilling | 拷问式追问工作流（主人自创，仅「启动拷问模式」触发） |
 
 三端同步：GitHub 本仓库 / Google Drive「知识库备份」/ NAS 知识库 `03-Skills/`。习惯先存云盘，再同步另外两端。
